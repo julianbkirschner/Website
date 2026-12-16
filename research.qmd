@@ -1,0 +1,25 @@
+---
+title: "Research"
+---
+
+My research is on norm change, cooperation and sustainability. My dissertation is titled *Signals, Beliefs and Coordination: Experiments on Norm Perceptions and Sustainable Choice*.
+
+::: {.entries}
+
+## Publications
+
+- Eriksson, K., Strimling, P., Vartanova, I., …, Kirschner, J., et al. (2025). Everyday norms have become more permissive over time and vary across cultures. *Communications Psychology, 3*, 145. <https://doi.org/10.1038/s44271-025-00324-4>
+
+## Under review
+
+- Kirschner, J., Engelmann, J. B., Lee, N., & Hausfeld, J. Ecolabels promote sustainable behavior in a dynamic common-pool resource dilemma. [Working paper (SSRN)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5706522)
+
+## In preparation
+
+- Kirschner, J., Vock, M., & Thuerridl, C. How diversity affects norm perceptions and creates social change.
+
+- Hoffmann, T., Kirschner, J., Lees, J., & Etzion, D. Equating common and effective? Testing a commonality–impact bias in pro-environmental behaviours and policies.
+
+- Kirschner, J., Engelmann, J. B., Lee, N., & Hausfeld, J. Attention, information positioning, and sustainable choice in a dynamic resource dilemma.
+
+:::

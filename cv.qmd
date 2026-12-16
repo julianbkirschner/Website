@@ -1,0 +1,92 @@
+---
+title: "CV"
+---
+
+::: {.cv}
+
+## Education
+
+| | |
+|---|---|
+| **University of Amsterdam** · PhD, Neuroeconomics, Consumer and Environmental Psychology<br>Faculty of Economics and Business. Supervisors: Jan Engelmann (promotor), Jan Hausfeld, Carina Thuerridl, Marlene Vock. Thesis submission planned for June 2027; defence expected August 2027. | Since Oct 2022 |
+| **University of Amsterdam** · MSc Neuroeconomics, cum laude | 2021 – 2022 |
+| **London School of Economics and Political Science** · MSc Psychology of Economic Life, Distinction | 2020 – 2021 |
+| **University of Mannheim** · BSc Business Administration | 2016 – 2019 |
+| **The University of Hong Kong** · Exchange semester, Psychology (DAAD scholarship) | 2018 – 2019 |
+
+## Research visit
+
+| | |
+|---|---|
+| **Stanford University** · Visiting Researcher, Doerr School of Sustainability (Environmental Social Sciences). Host: Sara Constantino. | Mar – Jun 2027 (upcoming) |
+
+## Invited talks and seminars
+
+| | |
+|---|---|
+| NoBeC (Norms and Behavioral Change) Talks, Center for Social Norms and Behavioral Dynamics, University of Pennsylvania | May 2027 (upcoming) |
+| Maastricht University, Behavioural & Experimental Economics brown bag seminar | May 2026 |
+| École Normale Supérieure, Paris, seminar, group of Stefano Palminteri | May 2026 |
+| Leuphana, seminar, group of Ulf Hahnel | Apr 2026 |
+| University of Amsterdam, department talks (Microeconomics/CREED, Marketing, Social Psychology) | 2022 – 2026 |
+
+## Conference presentations
+
+| | |
+|---|---|
+| ICAP, International Congress of Applied Psychology (Florence). "Seeing Spread: How diversity representation shapes norm perception, belief updating, and (sustainable) behaviour" (with Carina Thuerridl and Marlene Vock) | Jul 2026 |
+| ICEP, International Conference on Environmental Psychology. "Environmental behaviour and visual attention: Exploring a novel resource dilemma" | Jun 2025 |
+| DGPs Congress (Vienna). "A novel resource dilemma and the effect of ecolabels on producers' sustainable decision making" | Sep 2024 |
+| IAREP (Nice). "Future self and sustainable behaviour" | Jun 2023 |
+| CCC Meeting (Nottingham). "A novel resource dilemma and the effect of eco-labels and visual attention on 'producers'" | Apr 2023 |
+
+## Posters
+
+| | |
+|---|---|
+| Neuroeconomics Summer School (INSEAD). "Environmental behaviour and visual attention: Exploring a novel resource dilemma" | Aug 2025 |
+| Society for NeuroEconomics (Cascais). "Visual attention and information order in a novel resource dilemma" | Oct 2024 |
+| IAREP (Nice). "A novel resource dilemma and the effect of eco-labels and visual attention on producers' sustainable decisions" | Jun 2023 |
+| ICEP (Aarhus). "A novel resource dilemma and the effect of eco-labels and visual attention on producers' sustainable behaviour" | Jun 2023 |
+| Workshop with the Max Planck Institute for Human Development (Amsterdam). "A novel resource dilemma and the effect of eco-labels and visual attention on producers' sustainable behaviour" | Apr 2023 |
+| EGProc (Amsterdam). "Meta-norms and sustainability: how punishment endorsement can help us understand sustainable societies" | Jun 2022 |
+
+## Grants and awards
+
+| | |
+|---|---|
+| Travel grant, University of Amsterdam, €1,000 | Nov 2026 |
+| Research grant, Amsterdam Center for Behavioural Change (ACBC), University of Amsterdam, €4,800 (sole applicant) | Jul 2026 |
+| Research grant, A Sustainable Future (ASF), University of Amsterdam, €2,100 (with Marlene Vock and Carina Thuerridl) | Fall 2025 |
+| UVM grant, \$7,000 (with Dror Etzion, Tabea Hoffmann and Jeffrey Lees) | Fall 2025 |
+| Outreach grant for events, A Sustainable Future (ASF), €1,400 (with Cameron Brick) | Fall 2024 |
+| Research grant, A Sustainable Future (ASF), €1,450 (with Jan Willem Bolderdijk and Bastiaan Rutjens) | Spring 2024 |
+| Research grant, A Sustainable Future (ASF), €1,600 (with Frederic Basso) | Fall 2022 |
+| Scholarship, German Academic Exchange Service (DAAD) | 2018 – 2019 |
+
+## Teaching
+
+| | |
+|---|---|
+| Brain Organisation and Cognition for Behavioural Scientists, tutor and course co-coordinator | 2022 – present |
+| Introduction to MATLAB Programming for Behavioural Scientists, teaching assistant | 2022 – 2025 |
+| Microeconomics I, teaching assistant | 2022 – 2023 |
+| Microeconomics I, teaching assistant, market experiments | 2026 |
+| Master thesis supervision, MSc Neuroeconomics track (7 theses) | 2023 – present |
+| Bachelor thesis supervision, Behavioural Science & Sustainability (2 theses) | 2022 – 2023 |
+| BSc research internship supervision, Economics and Business (5 students) | 2026 |
+| Guest lecture on environmental psychology, social norms and the future self, MSc Psychology of Economic Life, London School of Economics and Political Science | Mar 2023 & Sep 2024 |
+
+## Service and affiliations
+
+| | |
+|---|---|
+| Member, PhD Council, Faculty of Economics and Business, University of Amsterdam | May 2024 – Sep 2026 |
+| Organiser, CREED Lunch Seminar, University of Amsterdam | Jan 2025 – Sep 2026 |
+| Organiser, inter-university lab day on environmental psychology and collective action, with research groups from Amsterdam, Groningen and Leiden | 2026 |
+| Co-organiser (with Cameron Brick), CSDS & ASF workshop "Challenges and futures for measuring environmental behaviour" | Mar 2025 |
+| Member, Kurt Lewin Institute (KLI), Dutch interuniversity graduate school in social psychology | 2023 – present |
+| Neuroeconomics Summer School, INSEAD | Aug 2025 |
+| Amsterdam Complexity School on Climate Change | Apr 2024 |
+
+:::

@@ -1,0 +1,22 @@
+---
+title: "Julian Kirschner"
+pagetitle: "Julian Kirschner"
+---
+
+::: {.lede}
+![](portrait.jpg){.portrait fig-alt="Portrait of Julian Kirschner"}
+I am a PhD candidate at the University of Amsterdam, working between neuroeconomics (CREED) and consumer and environmental psychology.
+:::
+
+I study how people perceive social norms, and how signals such as ecolabels help them coordinate on sustainable behaviour. My work uses incentivised economic experiments, eye-tracking and belief-learning paradigms.
+
+I am part of Jan Engelmann's [Affective Neuroeconomics Lab](https://neuroeconomist.net/) and of Cameron Brick's [environmental psychology lab](https://www.cameronbrick.com).
+
+From March to June 2027 I will be a visiting researcher at the Stanford Doerr School of Sustainability.
+
+Outside of research I run, cycle, swim and read.
+
+::: {.links}
+[Email](mailto:j.b.kirschner@uva.nl)
+[LinkedIn](https://www.linkedin.com/in/julian-kirschner)
+:::

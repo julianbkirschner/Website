@@ -1,0 +1,12 @@
+---
+title: "Notes"
+listing:
+  contents: notes
+  type: default
+  sort: "date desc"
+  fields: [date, title, description]
+  date-format: "D MMMM YYYY"
+  feed: true
+---
+
+Short, unfinished thoughts. One idea per note.

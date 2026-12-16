@@ -1,0 +1,14 @@
+---
+title: "Working title"
+description: "One sentence that says what this note is about."
+date: 2026-12-16
+draft: true
+---
+
+<!--
+This note is a draft: you see it in the local preview, but it is left
+out of the published site. When it is ready, delete the line
+"draft: true" above and publish.
+-->
+
+Write here. Aim for one idea and a few hundred words.

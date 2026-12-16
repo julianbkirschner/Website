@@ -1,0 +1,31 @@
+project:
+  type: website
+  # Only .qmd files become pages; README.md stays a plain repo file.
+  render:
+    - "*.qmd"
+
+website:
+  title: "Julian Kirschner"
+  site-url: https://juliankirschner.com
+  description: "Julian Kirschner – PhD candidate at the University of Amsterdam working on social norms, cooperation and sustainable behaviour."
+  navbar:
+    right:
+      - text: Research
+        href: research.qmd
+      - text: Notes
+        href: notes.qmd
+      - text: CV
+        href: cv.qmd
+  page-footer:
+    center: "Julian Kirschner · Amsterdam"
+
+format:
+  html:
+    theme: [default, styles.scss]
+    toc: false
+    link-external-newwindow: true
+    smooth-scroll: true
+    lang: en-GB
+    # No maths library is loaded, so no page calls a third-party server.
+    # Delete the next line if a note ever needs equations.
+    html-math-method: plain
