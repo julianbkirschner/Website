@@ -1,6 +1,10 @@
 [
   {
     "listing": "/notes.html",
-    "items": []
+    "items": [
+      "/notes/generic-individualism.html",
+      "/notes/what-the-pandemic-revealed.html",
+      "/notes/sustainability-in-our-economic-system.html"
+    ]
   }
 ]
