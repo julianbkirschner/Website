@@ -1,0 +1,113 @@
+---
+title: "Can psychology help people live more sustainably in our current economic system?"
+description: "An essay from December 2020, written during my MSc at the London School of Economics."
+date: 2020-12-15
+---
+
+### Current History of the Economic Contrasts
+
+With his famous analogy on the benevolence of "the butcher, the brewer, or the baker {…}" Smith (1776) stands as the father of the ideals of western economics. (Brown, 1997) The idea that individual strive for economic growth and maximisation, lead to the highest level of the collective good, built the frame for the developments of the capitalistic societies, and our current western economic system. (Adams et al., 2019; Collins, 1994) Building upon this base, societies and markets increasingly merged (Sandel, 2013; Polanyi, 2001), establishing an economic system, naturally rewarding economic gains such as individual profit maximisation and growth as means to satisfy other needs. Underlying are beliefs in the growth imperative (Schweickart, 2010)[^1], the power of supply and demand, self-interest, opportunity seizing and the belief in economic growth as the predictor for our own and societal well-being. (Jahan & Mahmud, 2015)
+
+In recent decades' research picked up on early critics of these beliefs. Researchers increasingly questioned whether Smith's invisible hand capitalism and the derived market economy could be a sustainable solution for humans and our economic system. (Martínez-Alier et al., 2010; Schweickart, 2010; Henrich et al., 2006; Neef, 2010) To quote the concern of one known opponent of market-centred societies:
+
+> "To allow the market mechanism to be the sole director of the fate of human beings and their natural environment {…} would result in the demolition of society." (Polanyi, 1957)
+
+His view depicts early critics such as Marx or Owen, but even contemporary economists pick up the rhetoric to emphasise the subsequent implications. (Sandel, 2013; Speth, 2008) Although most original system critical literature originated in socialist motivations, parts of the current discourse arrive at similar conclusions and agree that the system needs a change. Especially, the underlying question on how to sustain the environment without compromising human well-being and development, with adaptions to the current capitalistic system becomes increasingly prominent and early ideas get revived. (Leff, 2009; Schweickart, 2010) To understand the critical views, we have to define sustainability and explore the contradictions to our economic system.
+
+### Sustainability and Economic Contrasts
+
+Defining sustainability, we can derive three significant aspects. First, a system promoting self-interest and maximisation on the cost of long-term externalities and opportunity seizing on the cost of others can never offer a truly sustainable approach. Second, our costs can never outweigh our share of resources. Third, we can, therefore, conclude that sustainability is a state as a clear threshold is defined, between sustainable and unsustainable behaviour. Underlying is the general presumption for something to be sustainable it must be: "Capable of being maintained or continued at a certain {…} level". Moreover, the definition for economic actions is relevant "environmental degradation is minimised, esp. by avoiding the long-term depletion of natural resources" (OED, 2020) This is in line with the Brundtland Report's definition highlighting the development on the levels of environmental, social, and economic qualities, as well as showing the dichotomous nature: "Sustainable development is development that meets the needs of the present without compromising the ability of future generations to meet their own needs" (Brundtland, 1987) Combining definitions, we understand that sustainability can either be achieved or not, humanity can either live on the cost of nature and future generations or maintain the natural systems beyond the economic. (Martínez-Alier et al., 2010; Max-Neef, 2010) An analogy for this, is the footprint calculator and the question of how many earths we would need, sticking to our current behaviour and system? (Footprint Calculator, 2020; Oliveira, 2020) Additionally, we see that the imperatives of self-interest and growth maximisation stand in contrast to valuing future generations, as it promotes overconsumption. (Martínez-Alier et al., 2010) Finally, opportunity seizing, and growth endanger social and economic sustainability as well, as we live on costs of future generations, but already on less dominant actors in our current environment. (Mishan, 1993) This observation is in line with the early system critics and additionally, shows that the essential aspect of growth is unsustainable, with assumptions ranging from self-interest to Schumpeter's creative destruction. To sum it up, if we have a system that values and incentivises economic outcome over everything else, we have to explore whether it is possible to sustain every environmental, social or economic level without any deterioration within one or on the cost of other aspects. (Harari, 2016; Ehrlich & Ehrlich, 2013; Martínez-Alier et al., 2010; Max-Neef, 2010).
+
+### Sustainability in our current system?
+
+> "Capitalism as we know it is incapable of sustaining the environment." (Speth, 2008)
+
+With his famous parable of the herdsmen and their cattle, Garret Hardin (1968) introduces us to the tragedy of the commons and concludes that the rules in our system reward us individually for doing the wrong thing for the collective. Hardin highlights that the incentives within our economic system and its goals stand in contrast to sustainable positive common behaviour. Additionally, he brings one essential underlying presumption of our system ad absurdum, as he shows that the invisible hand cannot be a sustainable solution for human development and our economic system. The parable is just one example that shows how self-interest and the unlimited economic growth imperative, which are essential to our system, prohibit systematic sustainability. (Martínez-Alier et al., 2010; Schmuck & Vlek, 2003) Additionally, it shows how sustainability can only be achieved, if everyone in the system and therefore, the system itself, behaves sustainably. With this example and the arguments in the paragraph on sustainability, it is clear, that basic assumptions and pre-conditions of our current economic system stand in contrast to sustainability. Therefore, as the current system cannot achieve systematic sustainability, we have to question whether humans can be more sustainable within this economic system. (Mazar et al., 2020; Leff, 2009)
+
+> "Simply doing 'better' environmentally will not stop the unravelling of ecological relationships {..} larger changes are needed than we have seen so far" - Robert Engelman (Lovins, 2013, p. 5)
+
+What Engelman highlights is that sustainability is nothing we can be better at or do more, but instead is an actual state that does not compromise environmental, social, and economic current levels and their development. Therefore, we have to accept that sustainable behaviour on a systematic level is dichotomous, this implies that the broad spectrum of literature showing that interventions within our system might bring humans closer to sustainability (Abson et al., 2016), yet they will never make us sustainable if we operate within an unsustainable system. (Mols et al., 2015; Schmuck & Vlek, 2003) Nevertheless, literature shows that psychology can be leveraged to get closer to sustainability within our system (Barr et al., 2011). However, most interventions tackle one single problem by using a "shallow leverage point", and therefore, do not change the system (Abson et al., 2016).
+
+Abson et al. (2016) built a framework for leverage points for sustainability, based on "Meadows (1999) place to intervene in a system", and show that interventions such as nudges, psychologically designed taxes or strengths of feedback loops, only "scratch the surface" of behaviour and systems.
+
+Therefore, we can conclude that although psychological measures can bring us closer to sustainability, they cannot make humans more sustainable, if they do not live in a system that allows sustainability. This brings us back to the beginning, and the critic of our current economic system, our only way to sustainability appears to be changing the system we live in. (Ehrlich & Ehrlich, 2013)
+
+### Psychology, changing the system and the path to sustainability
+
+> "Climate change is ultimately caused by physical and social structures that foster unsustainable habits. The solution must similarly come from reimagining structures that instead foster sustainability." (Mazar et al., 2020)
+
+To create a sustainable system, we have to find adaptions, to create a system that maintains the current economic, ecologic and social levels for humans. To find adaptions and create the change, we have to understand and become aware of the drivers of our unsustainable behaviour.(Lewin, 1947) Therefore, we have to reiterate the unsustainable conditions of the system, identify the subsequent incentives that make humans behave unsustainably and adhere to the system, and finally determine the leverage points to intervene.
+
+First, the most critical conditions and presumptions of the system are as discussed the economic growth imperative, self-interest as the best means to the collectively best outcome, the guiding power of supply and demand and therefore, the effectiveness of markets, and the belief in economic growth as the best predictor for human well-being. To change these presumptions, we have to analyse their adverse interaction with the environment and human behaviour, often defined as "the human predicament". (Ehrlich & Ehrlich, 2013)
+
+Second, we have to assess again how these conditions shape unsustainable behaviour and why humans are motivated to stick with them. This makes a psychological analysis inevitable as Psychology is the scientific endeavour into human behaviour (OED, 2020c) to acquire an understanding of people's motivations, goals, perceptions and beliefs. Additionally, psychology is not just essential to understand the behaviour, but also decisive to make humans aware of unsustainable practices, especially on social and economic levels. Ecologically unsustainable behaviour is determined by "Environmentalist", observing the impacts of human behaviour on their environment, after which Psychologist determine underlying motivations for the behaviour. Social and parts of economic unsustainability, on the other hand, have to be observed and explained by psychologists. The three economic conditions tackled with this approach are self-interest, supply and demand and economic growth as a predictor of well-being. First, self-interest, as we have seen with the "Commons Dilemma", is not just ecological unsustainable, but in addition socially and economically unsustainable, as self-interest compromises needs and abilities of others by fostering overconsumption of common resources and in consequences creates economic externalities. Second, psychology shows how easily manipulatable supply and demand are, and misconceptions and biases often drive demand. Moreover, Psychologist can explain how future costs and demand are discounted and therefore misrepresented. (Ehrlich & Ehrlich, 2013) This observation can be expanded to the explanation of why long-term benefits are often misinterpreted. Third, economic growth and prosperity are seen as predictors of human well-being. (Jahan & Mahmud, 2015) However, Psychologist and social scientist have shown that most western societies have reached a peak as further growth might not only deteriorate societal well-being but in addition, shows no more correlation with individual well-being after a threshold. (Kahneman & Deaton, 2010; Easterlin & Angelescu, 2007; Neef, 1995; Easterlin, 1974) Finally, we have to determine the leverage points to intervene in the system; here again, psychology is vital. In Meadows original framework, six deep leverage points are pointed out (Abson et al., 2016), three of them show a clear link to psychology. The most important one is "the mindset/paradigms out of which the system arises", as we have seen above, psychology is needed to change and understand beliefs and motivations, and therefore, mindsets. (OED, 2020a) Additionally "the rules of the system (such as incentives and constraints)" and the structure and access to information are deep leverage points where we need psychology to understand the relevant behaviour and motivations in the context of the human environment. This is supported by Abson et al. (2016), who conclude that two of the most important realms of deep leverage points are: "people's connections to nature and their influences on sustainability outcomes" and "knowledge production and use in transformational processes".
+
+In conclusion, psychology offers us the tools to understand, become aware and leverage human behaviours, their preferences and motivations within their environment. Therefore, we can view humans more from a substantivist (Polanyi, 1957) economic perspective, which equips us to create a sustainable economic system more embedded in the environment and based on human goals and motivations instead of economic ones. To give a final answer to the question, within our current system sustainability is not possible. Viewing sustainability as an achievable state, the system, being unsustainable in the base, prohibits humans within it to be sustainable. Nevertheless, Psychology is essential to leverage the right approaches and insights to steer our system towards a sustainable direction. It might even have the power to make the butcher benevolent towards nature, future generations and everything else in our future economic and ecological system.
+
+[^1]: “Ceaseless growth may be irrational from a planetary perspective, but it is a functional requirement for the dominant economic structures that underlie our present world.” (Schweickart, 2010)
+
+### References
+
+::: {.refs}
+
+Abson, D., Fischer, J., Leventon, J., Newig, J., Schomerus, T., Vilsmaier, U., von Wehrden, H., Abernethy, P., Ives, C., Jager, N., & Lang, D. (2016). Leverage points for sustainability transformation. AMBIO A Journal of the Human Environment.
+
+Adams, G., Estrada‐Villalta, S., Sullivan, D., & Markus, H. R. (2019). The Psychology of Neoliberalism and the Neoliberalism of Psychology. Journal of Social Issues, 75(1), 189–216. <https://doi.org/10.1111/josi.12305>
+
+Barr, S., Gilg, A., & Shaw, G. (2011). 'Helping People Make Better Choices': Exploring the behaviour change agenda for environmental sustainability. Applied Geography, 31(2), 712–720. <https://doi.org/10.1016/j.apgeog.2010.12.003>
+
+Brown, V. (1997). 'Mere Inventions of the Imagination': A Survey of Recent Literature on Adam Smith. Economics & Philosophy, 13(2), 281–312. <https://doi.org/10.1017/S0266267100004521>
+
+Collins, D. (1994). The Fall of Business Ethics in Capitalist Society: Adam Smith Revisited. Business Ethics Quarterly, 4(4), 519–535. <https://doi.org/10.2307/3857348>
+
+Easterlin, RICHARD A. (1974). Does Economic Growth Improve the Human Lot? Some Empirical Evidence. In P. A. David & M. W. Reder (Eds.), Nations and Households in Economic Growth (pp. 89–125). Academic Press. <https://doi.org/10.1016/B978-0-12-205050-3.50008-7>
+
+Easterlin, Richard A, & Angelescu, L. (2007). Modern Economic Growth and Quality of Life: Cross Sectional and Time Series Evidence. IZA Discussion Papers, No.2755, IZA
+
+Ehrlich, P. R., & Ehrlich, A. H. (2013). Can a collapse of global civilisation be avoided? Proceedings of the Royal Society B: Biological Sciences, 280(1754), 20122845. <https://doi.org/10.1098/rspb.2012.2845>
+
+Footprint Calculator. (n.d.). How Many Planets Does It Take to Sustain Your Lifestyle? Retrieved 12 December 2020, from <http://www.footprintcalculator.org/>
+
+Harari, Y. N. (2016). Homo Deus: A Brief History of Tomorrow (1st edition). Harvill Secker.
+
+Hardin, G. (1968). The Tragedy of the Commons. Science, 162(3859), 1243–1248. <https://doi.org/10.1126/science.162.3859.1243>
+
+Henrich, J., Boyd, R., Bowles, S., Camerer, C., Fehr, E., Gintis, H., McElreath, R., Alvard, M., Barr, A., Ensminger, J., Henrich, N., Hill, K., Gil-White, F., Gurven, M., Marlowe, F., Patton, J., & Tracer, D. (2006). "Economic man" in cross-cultural perspective: Behavioral experiments in 15 small-scale societies. The Behavioral and Brain Sciences, 28, 795–815; discussion 815. <https://doi.org/10.1017/S0140525X05000142>
+
+Jahan, S., & Mahmud, A. S. (2015). What Is Capitalism? - Back to Basics—Finance & Development. International Monetary Fund. <https://www.imf.org/external/pubs/ft/fandd/2015/06/basics.htm>
+
+Kahneman, D., & Deaton, A. (2010). High income improves evaluation of life but not emotional well-being. Proceedings of the National Academy of Sciences, 107(38), 16489–16493. <https://doi.org/10.1073/pnas.1011492107>
+
+Leff, E. (2009). Marxism and the environmental question: From the critical theory of production to an environmental rationality for sustainable development: Capitalism Nature. <https://www.tandfonline.com/doi/abs/10.1080/10455759309358531?journalCode=rcns20>
+
+Lovins, H. (2013). State of the World 2013: Is Sustainability Still Possible?, Washington DC, Island Press.
+
+Martínez-Alier, J., Pascual, U., Vivien, F.-D., & Zaccai, E. (2010). Sustainable de-growth: Mapping the context, criticisms and future prospects of an emergent paradigm. Ecological Economics, 69(9), 1741–1747. <https://doi.org/10.1016/j.ecolecon.2010.04.017>
+
+Max-Neef, M. (1995). Economic growth and quality of life: A threshold hypothesis. Ecological Economics, 15(2), 115–118. <https://doi.org/10.1016/0921-8009(95)00064-X>
+
+Max-Neef, M. (2010). The world on a collision course and the need for a new economy. Ambio, 39(3), 200–210. <https://doi.org/10.1007/s13280-010-0028-1>
+
+Mazar, A., Tomaino, G., Carmon, Z., & Wood, W. (2020). Sustaining Sustainability: Lessons from the Psychology of Habits. PsyArXiv. <https://doi.org/10.31234/osf.io/kwdh9>
+
+Mishan, E. (1993). The Costs of Economic Growth: Revised Edition (2nd edition). Praeger. <http://www.thesocialcontract.com/pdf/seventeen-one/tsc_17_1_mishan.pdf>
+
+Mols, F., Haslam, S. A., Jetten, J., & Steffens, N. K. (2015). Why a nudge is not enough: A social identity critique of governance by stealth. European Journal of Political Research, 54(1), 81–98. <https://doi.org/10.1111/1475-6765.12073>
+
+Oliveira, S. (2020). How many Earths do we need to sustain your lifestyle? [Blog]. Science Station. <https://the-science-station.com/2020/02/01/earth-sustain-your-lifestyle/>
+
+Oxford English Dictionary. (2020a). Mindset, n. In OED Online. Oxford University Press. <https://www.oed.com/view/Entry/252842>
+
+Oxford English Dictionary. (2020b). Sustainable, adj. In Oxford English Dictionary. Oxford University Press. <https://www.oed.com/view/Entry/195210>
+
+Polanyi, K. (1957). The great transformation: The political and economic origins of our time. MA: Beacon Press.
+
+Schmuck, P., & Vlek, C. (2003). Psychologists can do much to support sustainable development. European Psychologist, 8, 66–76. <https://doi.org/10.1027//1016-9040.8.2.66>
+
+Schweickart, D. (2010). Is Sustainable Capitalism Possible? Procedia - Social and Behavioral Sciences, 2(5), 6739–6752. <https://doi.org/10.1016/j.sbspro.2010.05.020>
+
+Smith, A. (1776). The Wealth of Nations. CreateSpace Independent Publishing Platform.
+
+Speth, J. G. (2008). The Bridge at the Edge of the World: Capitalism, the Environment, and Crossing from Crisis to Sustainability. Yale University Press. <https://www.jstor.org/stable/j.ctt1npkxd>
+
+:::

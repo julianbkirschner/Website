@@ -7,6 +7,7 @@ project:
 website:
   title: "Julian Kirschner"
   site-url: https://juliankirschner.com
+  favicon: favicon.png
   description: "Julian Kirschner – PhD candidate at the University of Amsterdam working on social norms, cooperation and sustainable behaviour."
   navbar:
     right:

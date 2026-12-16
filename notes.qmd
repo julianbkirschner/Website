@@ -9,4 +9,4 @@ listing:
   feed: true
 ---
 
-Short, unfinished thoughts. One idea per note.
+Unfinished thoughts. Sometimes longer than a sentence. One idea per note.

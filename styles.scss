@@ -157,3 +157,24 @@ img.portrait {
     margin: 0 0 1.25rem 0;
   }
 }
+
+// Notes: section headings and reference lists in longer essays.
+h3 {
+  font-size: 1.25rem;
+  margin-top: 2.25rem;
+}
+
+.refs p {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  padding-left: 1.5em;
+  text-indent: -1.5em;
+  margin-bottom: 0.6rem;
+  overflow-wrap: anywhere;
+}
+
+blockquote {
+  border-left: 2px solid rgba($ink, 0.25);
+  color: $ink;
+  font-style: italic;
+}
